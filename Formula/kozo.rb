@@ -2,27 +2,27 @@
 class Kozo < Formula
   desc "Personal software factory that runs on your own machine"
   homepage "https://github.com/kechol/kozo"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/kechol/kozo/releases/download/v0.1.0/kozo-0.1.0-darwin-arm64.tar.gz"
-      sha256 "fd106d7524d471ebdf7746a69cf8d51248524de9ebfd0e8c45b82011f95e66cc"
+      url "https://github.com/kechol/kozo/releases/download/v0.2.0/kozo-0.2.0-darwin-arm64.tar.gz"
+      sha256 "695b818a9fd172333f59700ec55f92be63023e2a51d95f084ea344db406071ef"
     end
     on_intel do
-      url "https://github.com/kechol/kozo/releases/download/v0.1.0/kozo-0.1.0-darwin-x64.tar.gz"
-      sha256 "8a9a09198c2f7adddea6219347877ddf34590e58b8911f0d1675e6ff8538a60d"
+      url "https://github.com/kechol/kozo/releases/download/v0.2.0/kozo-0.2.0-darwin-x64.tar.gz"
+      sha256 "718330c857d31de8a6a42265a4d2a95ff9b3eb6c93fefb2b59e60aac1518edb5"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/kechol/kozo/releases/download/v0.1.0/kozo-0.1.0-linux-arm64.tar.gz"
-      sha256 "fd68e13af1d89d004674257d13505e9a76b98fd1d693a59baabef3e23a90f0b5"
+      url "https://github.com/kechol/kozo/releases/download/v0.2.0/kozo-0.2.0-linux-arm64.tar.gz"
+      sha256 "4ab638532c0256b1c75925589150742cc9a1d595a6ef004f9da01cc6ecdcdbd4"
     end
     on_intel do
-      url "https://github.com/kechol/kozo/releases/download/v0.1.0/kozo-0.1.0-linux-x64.tar.gz"
-      sha256 "95a3378daeae8be7157e497e961bf7937831520c7693aaab07067a6f19304d8e"
+      url "https://github.com/kechol/kozo/releases/download/v0.2.0/kozo-0.2.0-linux-x64.tar.gz"
+      sha256 "5e283c26d0c5ee8ea9c9dc0409f97452fe1497dc9706c4da3efceb0f12983865"
     end
   end
 
