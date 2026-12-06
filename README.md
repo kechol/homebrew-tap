@@ -42,3 +42,10 @@ brew install kechol/tap/kozo
 brew install kechol/tap/kura
 ```
 
+## nod
+
+[`nod`](https://github.com/kechol/nod) — Claude Code PermissionRequest hook that allows asks only within the range a human has already judged.
+
+```sh
+brew install --cask kechol/tap/nod
+```
