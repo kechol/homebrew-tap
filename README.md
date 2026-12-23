@@ -10,6 +10,14 @@ Homebrew tap for [kechol](https://github.com/kechol)'s tools.
 brew install kechol/tap/browser-review
 ```
 
+## buhin
+
+[`buhin`](https://github.com/kechol/buhin) — CLI that identifies the technologies a website uses, from external access alone.
+
+```sh
+brew install --cask kechol/tap/buhin
+```
+
 ## evalsig
 
 [`evalsig`](https://github.com/kechol/evalsig) — statistics and signal detection for evaluation records.
